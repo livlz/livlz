@@ -1,16 +1,21 @@
-## Hi there 👋
+##  Hola, soy  Lia Vélez  🐛✨
 
-<!--
-**livlz/livlz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+— Ciberseguridad & GRC
+**Analista de Seguridad de la Información | SGSI (ISO 27001) | Blue Team (SOC/SIEM) | Automatización** 
 
-Here are some ideas to get you started:
+- 🔐 Políticas, procedimientos y matrices de riesgo (ISO 27001).
+- 🌱🛡️ Detecciones SOC/SIEM, Sysmon/Sigma y respuesta a incidentes.
+- ☁️ Buenas prácticas de nube y hardening.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  
+## 🔭 Proyectos destacados
+- **GRC-SGSI Kit** → Plantillas ISO 27001 (redactadas), RACI, BYOD, IR.  
+- **SOC SIEM Lab** → Detecciones + datos ficticios, consultas y reportes.  
+- **IR Playbooks** → Runbooks por escenario (phishing, malware, pérdida de equipo).  
+
+## 🧰 Tech & Marcos
+SIEM/EDR ; ISO/IEC 27001:2022, NIST, MITRE ATT&CK, CIS Controls;  
+GitHub Actions, Python/PowerShell, Bash, Markdown.
+
+## 📫 Contacto
+LinkedIn: https://www.linkedin.com/in/morelia-velez
